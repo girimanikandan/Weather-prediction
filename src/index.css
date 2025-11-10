@@ -1,0 +1,58 @@
+body{
+  background-color: aqua;
+  display: flex;
+  justify-content: center;
+
+}
+.container{
+  background-color: white;
+  text-align: center;
+  padding-right: 10%;
+  padding-bottom: 40%;
+  margin-top: 200px;
+  height: 600px;
+}
+.input-container{
+  margin: 0 auto;
+  text-align: center;
+  color: black;
+  font-size: x-large;
+  width: 500px;
+  padding-bottom: 50px;
+  
+}
+.cityInput{
+  height: 30px;
+  font-size: x-large;
+}
+.btn{
+  background-color: blue;
+  padding: 10px;
+  color: whitesmoke;
+  text-align: center;
+  cursor: pointer;
+  margin-top: 40px;
+  margin-left: 140px;
+  margin-right: 150px;
+}
+.btn :hover{
+ background-color: darkblue;
+}
+.rt{
+  width: 250px;
+  height: 250px;
+  margin-left: 10%;
+}
+.city{
+  text-align: center;
+  color: blueviolet;
+}
+.temp{
+  color: brown;
+}
+.climate{
+  color: rgb(233, 17, 175);
+}
+.humidity{
+  color: brown;
+}

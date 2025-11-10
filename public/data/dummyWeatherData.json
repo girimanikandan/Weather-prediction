@@ -1,0 +1,42 @@
+{
+ "weatherDataList" : [
+  { "id": 1, "city": "Andhra Pradesh", "temp": "32°C", "condition": "Sunny", "humidity": 58 },
+  { "id": 2, "city": "Arunachal Pradesh", "temp": "24°C", "condition": "Cloudy", "humidity": 75 },
+  { "id": 3, "city": "Assam", "temp": "29°C", "condition": "Rainy", "humidity": 82 },
+  { "id": 4, "city": "Bihar", "temp": "31°C", "condition": "Humid", "humidity": 79 },
+  { "id": 5, "city": "Chhattisgarh", "temp": "33°C", "condition": "Sunny", "humidity": 60 },
+  { "id": 6, "city": "Goa", "temp": "30°C", "condition": "Cloudy", "humidity": 80 },
+  { "id": 7, "city": "Gujarat", "temp": "35°C", "condition": "Hot", "humidity": 50 },
+  { "id": 8, "city": "Haryana", "temp": "30°C", "condition": "Sunny", "humidity": 55 },
+  { "id": 9, "city": "Himachal Pradesh", "temp": "18°C", "condition": "Cool", "humidity": 50 },
+  { "id": 10, "city": "Jharkhand", "temp": "30°C", "condition": "Humid", "humidity": 70 },
+  { "id": 11, "city": "Karnataka", "temp": "28°C", "condition": "Cloudy", "humidity": 72 },
+  { "id": 12, "city": "Kerala", "temp": "29°C", "condition": "Rainy", "humidity": 85 },
+  { "id": 13, "city": "Madhya Pradesh", "temp": "32°C", "condition": "Sunny", "humidity": 59 },
+  { "id": 14, "city": "Maharashtra", "temp": "31°C", "condition": "Cloudy", "humidity": 68 },
+  { "id": 15, "city": "Manipur", "temp": "25°C", "condition": "Rainy", "humidity": 77 },
+  { "id": 16, "city": "Meghalaya", "temp": "23°C", "condition": "Rainy", "humidity": 84 },
+  { "id": 17, "city": "Mizoram", "temp": "24°C", "condition": "Cloudy", "humidity": 79 },
+  { "id": 18, "city": "Nagaland", "temp": "25°C", "condition": "Cloudy", "humidity": 76 },
+  { "id": 19, "city": "Odisha", "temp": "33°C", "condition": "Humid", "humidity": 80 },
+  { "id": 20, "city": "Punjab", "temp": "29°C", "condition": "Sunny", "humidity": 54 },
+  { "id": 21, "city": "Rajasthan", "temp": "37°C", "condition": "Hot", "humidity": 40 },
+  { "id": 22, "city": "Sikkim", "temp": "20°C", "condition": "Cool", "humidity": 70 },
+  { "id": 23, "city": "Tamil Nadu", "temp": "34°C", "condition": "Sunny", "humidity": 65 },
+  { "id": 24, "city": "Telangana", "temp": "33°C", "condition": "Sunny", "humidity": 62 },
+  { "id": 25, "city": "Tripura", "temp": "28°C", "condition": "Rainy", "humidity": 82 },
+  { "id": 26, "city": "Uttar Pradesh", "temp": "31°C", "condition": "Humid", "humidity": 73 },
+  { "id": 27, "city": "Uttarakhand", "temp": "22°C", "condition": "Cool", "humidity": 60 },
+  { "id": 28, "city": "West Bengal", "temp": "30°C", "condition": "Rainy", "humidity": 80 },
+  { "id": 29, "city": "Delhi", "temp": "32°C", "condition": "Sunny", "humidity": 55 },
+  { "id": 30, "city": "Puducherry", "temp": "31°C", "condition": "Cloudy", "humidity": 78 },
+  { "id": 31, "city": "Jammu and Kashmir", "temp": "16°C", "condition": "Cool", "humidity": 52 },
+  { "id": 32, "city": "Ladakh", "temp": "12°C", "condition": "Cold", "humidity": 40 },
+  { "id": 33, "city": "Chandigarh", "temp": "30°C", "condition": "Sunny", "humidity": 53 },
+  { "id": 34, "city": "Lakshadweep", "temp": "28°C", "condition": "Rainy", "humidity": 83 },
+  { "id": 35, "city": "Andaman and Nicobar Islands", "temp": "27°C", "condition": "Cloudy", "humidity": 85 }
+]
+
+
+}
+
